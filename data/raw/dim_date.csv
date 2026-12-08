@@ -892,3 +892,6 @@ date,year,quarter,month_number,month_name,week_number,day,day_name,is_weekend,mo
 2026-06-09,2026,Q2,6,June,24,9,Tuesday,0,2026-06
 2026-06-10,2026,Q2,6,June,24,10,Wednesday,0,2026-06
 2026-06-11,2026,Q2,6,June,24,11,Thursday,0,2026-06
+2026-06-12,2026,Q2,6,June,24,12,Friday,0,2026-06
+2026-06-13,2026,Q2,6,June,24,13,Saturday,1,2026-06
+2026-06-14,2026,Q2,6,June,24,14,Sunday,1,2026-06

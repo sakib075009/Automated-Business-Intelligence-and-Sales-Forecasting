@@ -1,15 +1,15 @@
 {
-  "next_batch_index": 2,
-  "last_run_date": "2026-12-07",
+  "next_batch_index": 3,
+  "last_run_date": "2026-12-08",
   "source_hashes": {
-    "fact_sales": "924b08c6d0ca920961f9f738cae907c6668b1016ac1a6d703498749039aa06f9",
-    "dim_date": "2eb2e6e8382cf6971ddc311c5965a9659ca0f0912ce268af389426716c6b68bb"
+    "fact_sales": "603f16add2e37dda4809c7cddbe7c56605553beb943908b0b6346531a50a06d8",
+    "dim_date": "c907ae21aa88a4752920d5d5611375184ba12261a1cfe1644897164157ed9010"
   },
-  "last_generated_date": "2026-06-11",
-  "last_generated_lines": 130,
+  "last_generated_date": "2026-06-14",
+  "last_generated_lines": 134,
   "daily_line_counts": {
-    "2026-06-09": 46,
-    "2026-06-10": 43,
-    "2026-06-11": 41
+    "2026-06-12": 43,
+    "2026-06-13": 48,
+    "2026-06-14": 43
   }
 }
