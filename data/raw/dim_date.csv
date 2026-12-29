@@ -954,3 +954,6 @@ date,year,quarter,month_number,month_name,week_number,day,day_name,is_weekend,mo
 2026-08-10,2026,Q3,8,August,33,10,Monday,0,2026-08
 2026-08-11,2026,Q3,8,August,33,11,Tuesday,0,2026-08
 2026-08-12,2026,Q3,8,August,33,12,Wednesday,0,2026-08
+2026-08-13,2026,Q3,8,August,33,13,Thursday,0,2026-08
+2026-08-14,2026,Q3,8,August,33,14,Friday,0,2026-08
+2026-08-15,2026,Q3,8,August,33,15,Saturday,1,2026-08
